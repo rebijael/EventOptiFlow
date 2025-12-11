@@ -1,0 +1,186 @@
+/* 🌈 Pastel Professional Theme - Baby Blue Base 🌈 */
+
+/* COLOR PALETTE */
+:root {
+  --pastel-green: #b8eedc;
+  --pastel-blue: #a0c8ff; /* new button blue */
+  --pastel-blue-hover: #88b7ff;
+  --pastel-iceblue: #cfe4ff; /* card header */
+  --pastel-lilac: #d7b9ff;
+  --neutral-bg: #ffffff;
+  --soft-border: #e0e0e0;
+}
+
+/* GLOBAL */
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #E8F3FF !important; /* FORCE baby blue */
+  color: #1a1a1a;
+}
+
+
+/* PAGE WRAPPER */
+
+.page {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* CARDS */
+
+.card {
+  background: var(--neutral-bg);
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid var(--soft-border);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+}
+
+/* Card Tag */
+.card-header {
+  background: #FFF4B8; /* pastel yellow */
+  padding: 6px 12px;
+  border-radius: 8px;
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #1a1a1a;
+}
+
+/* INPUTS */
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--soft-border);
+  background: #fafbff;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--pastel-blue);
+  outline: none;
+  box-shadow: 0 0 4px rgba(160, 200, 255, 0.6);
+}
+
+/* SUBTITLE */
+
+.subtitle {
+  font-size: 14px;
+  color: #666;
+}
+
+/* BUTTONS */
+
+button {
+  background: #C7B8FF; /* pastel purple */
+  border: none;
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  transition: 0.25s;
+  box-shadow: 0 4px 8px rgba(199, 184, 255, 0.4);
+}
+
+button:hover {
+  background: #B8A6FF;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+
+/* NAVBAR */
+
+.navbar {
+  background: var(--neutral-bg);
+  padding: 16px 26px;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-brand {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--pastel-blue); /* baby blue accent */
+}
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #444;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--pastel-lilac); /* soft lilac hover */
+}
+
+/* CARD HOVER (optional but cute!) */
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.07);
+  transition: 0.25s ease;
+}
+/* HOME PAGE */
+
+.home-container {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.home-title {
+  font-size: 48px;
+  font-weight: 800;
+  color: #6A5ACD; /* soft purple */
+  margin-bottom: 10px;
+}
+
+.home-subtitle {
+  font-size: 20px;
+  color: #444;
+  margin-bottom: 40px;
+}
+
+.home-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 280px;
+  margin: 0 auto;
+}
+
+.home-buttons button {
+  background: #C7B8FF; /* pastel purple */
+  border: none;
+  padding: 14px 20px;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0px 5px 12px rgba(199, 184, 255, 0.4);
+}
+
+.home-buttons button:hover {
+  background: #B8A6FF;
+  transform: translateY(-3px);
+}

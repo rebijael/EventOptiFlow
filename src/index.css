@@ -1,0 +1,5 @@
+/* src/index.css */
+html,body,#root { height: 100%; }
+body { margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: #f3f4f6; }
+a { color: inherit; text-decoration: none; }
+input, button { font-family: inherit; }
